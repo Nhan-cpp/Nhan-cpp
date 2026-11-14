@@ -18,8 +18,11 @@
 
 ### 🎖️🥇🥈🥉🏅📜🏆 Achievements
 
-- 
-
+| Badge | Tournament | Legendary Loot |
+| :---: | :--- | :--- |
+| 🏅 | **2025 ICPC Southern Vietnam Provincial Contest** | **Honorable Mention** |
+| 🏅 | **2025 ICPC Vietnam National Contest** | **Honorable Mention** |
+| 🏅 | **2026 ICPC Vietnam National Contest** | **117th-Place** |
 ---
 
 ## ⚒️ Tech Stack
