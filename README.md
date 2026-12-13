@@ -23,6 +23,7 @@
 | 🏅 | **2025 ICPC Southern Vietnam Provincial Contest** | **Honorable Mention** |
 | 🏅 | **2025 ICPC Vietnam National Contest** | **Honorable Mention** |
 | 🏅 | **2026 ICPC Vietnam National Contest** | **117th-Place** |
+| 🏅 | **The 2026 ICPC Asia Danang Regional Contest** | **Honorable Mention** |
 ---
 
 ## ⚒️ Tech Stack
